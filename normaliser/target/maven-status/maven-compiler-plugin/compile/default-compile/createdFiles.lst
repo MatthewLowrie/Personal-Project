@@ -1,0 +1,6 @@
+com.feefo.normaliser.StaticTitleRepository.class
+com.feefo.normaliser.StringSimilarity.class
+com.feefo.normaliser.Normaliser.class
+com.feefo.normaliser.DiceCoefficientSimilarity.class
+com.feefo.normaliser.JobTitleMatcher.class
+com.feefo.normaliser.TitleRepository.class
